@@ -1,0 +1,43 @@
+<eSocial xmlns="http://www.esocial.gov.br/schema/evt/evtTributos/v02_05_00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <evtTributos Id="IDE149383D36D14C0">
+    <ideEvento>
+      <indRetif>1</indRetif>
+      <nrRecibo/>
+      <tpAmb>2</tpAmb>
+      <procEmi>1</procEmi>
+      <verProc>1.0.0</verProc>
+    </ideEvento>
+    <ideEmpregador>
+      <tpInsc>1</tpInsc>
+      <nrInsc>12345678901234</nrInsc>
+    </ideEmpregador>
+    <ideTrabalhador>
+      <cpfTrab>99999999999</cpfTrab>
+      <nmTrab>Isabela Rocha Santana</nmTrab>
+    </ideTrabalhador>
+    <infoTributos>
+      <anoBase>2023</anoBase>
+      <vlrBaseCalculo>108000.0</vlrBaseCalculo>
+      <vlrImpostoDevido>9500.0</vlrImpostoDevido>
+    </infoTributos>
+  </evtTributos>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+                <SignedInfo>
+                    <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+                    <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+                    <Reference URI="">
+                        <Transforms>
+                            <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+                            <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+                        </Transforms>
+                        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+                        <DigestValue>3gu9l7yBICHCoYgPud8kQBs7K472J3bBE8xqiVm1PU8=</DigestValue>
+                    </Reference>
+                </SignedInfo>
+                <SignatureValue>nJI+P/WwqoyAeUnyV6NxyF49lt60kOKWxIC2+ojeJgx1kmFwzu9LZLIGgfXS+F41wWCjE9PH1cZ66cjX27/t2p5jEvm83QP359Pc07xhZBi2gbQFG10/1XqdNqUnDShvX+jH1tzwTuh8vzXT51rHHTMJUl3qeZDAKQqNLrLNq0SJ63uH3vxM7KgnYf8y8tooUOZKFEuVEljYifm8JYk/3NRypkRMSlbfAeSCOwnb+5hM66cCDlPR5YPJgfad7z6Lubm0emhbBtFYKfISYcB5EbwuVrq7YIBbK0ne+subY5GyBXgvSsxlXXaWq/81VVCEt85WgKzT85nXLZyooX6nQQ==</SignatureValue>
+                <KeyInfo>
+                    <X509Data>
+                        <X509Certificate>LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURlRENDQW1DZ0F3SUJBZ0lVRjEwUHdrYXRpQ0lIaWY2UDZ6RENhRldOU3A4d0RRWUpLb1pJaHZjTkFRRUwKQlFBd2FURUxNQWtHQTFVRUJoTUNRbEl4Q3pBSkJnTlZCQWdNQWxOUU1STXdFUVlEVlFRSERBcFR3Nk52SUZCaApkV3h2TVJVd0V3WURWUVFLREF4VVpYTjBJRU52YlhCaGJua3hJVEFmQmdOVkJBTU1HRTF2WTJzZ1pWTnZZMmxoCmJDQkRaWEowYVdacFkyRjBaVEFlRncweU5UQTNNVEl3TURRMU16ZGFGdzB5TmpBM01USXdNRFExTXpkYU1Ha3gKQ3pBSkJnTlZCQVlUQWtKU01Rc3dDUVlEVlFRSURBSlRVREVUTUJFR0ExVUVCd3dLVThPamJ5QlFZWFZzYnpFVgpNQk1HQTFVRUNnd01WR1Z6ZENCRGIyMXdZVzU1TVNFd0h3WURWUVFEREJoTmIyTnJJR1ZUYjJOcFlXd2dRMlZ5CmRHbG1hV05oZEdVd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUURib0t6TWVBY0UKWUU3MTFKK0JWM1hva1U1VWRvQXFXemM2bGZMa1FBa1hpT2hObWdaZHZuWkRmb3JuK2VQbEZGcGtha1Z5SFd5YQp1c2pZc0lndjZ0VEhVUEViTTQvUVkwMElVSWVaYmY1dGdLaVdldUtER2ZtSTJaS1dTWjVtdFlIVVNEN1hKcGR2CkpIZy9nbHp4eGhaSFdNSHZ2Ny9CSnlWRXlCbWZ4NHRxUWN2ZVhGcWpFeEJtSDgxQlViVkNRM2FUNFNaQVFUTjUKSW1lc09SMWxudlFFeDVUK1p2OTBZSytPRlpORHVPWVJBb2JkVmRYaFZVQ1R5WFMzd2ZKS1BrTnh0RTAxVTlxVQptSjJaNVZqdmNGeG1GaXdXSEFDc01KR2JVR25yUjRuVnM1dW96VzFpSWVDUDdHMmxGUkw4Zk9SSzh4bU12c215CjlUTGFwS1c4NTFLSkFnTUJBQUdqR0RBV01CUUdBMVVkRVFRTk1BdUNDV3h2WTJGc2FHOXpkREFOQmdrcWhraUcKOXcwQkFRc0ZBQU9DQVFFQUx4MWYwTVdhYW1qaVJxN1dPUXdrNklpR0gwWGxtOWJYeDk2SnhmdG5FcEwvUHU1bwpzUDR3SmFyR1M5ODdTdjRuMHUwOUt3YTlDUkJkNE9DeU1kUXdNUFlKWXJmSHlWcSs4dWs1OEhwUzRxd0ZVVkdECkFsL2FqM0NvYlZBYzhVaVZQTEVsWmgzSDljdFptM2FJUG11UkFuODBmRTJVTXcyMW90aU1jUTdZQ0dNa0x1RVIKWlZRODRTcVg1bk9yZnMwRHE4d2Fmdnh3bjlGcGlhd1kzTTVCVmE5ZURvOHJmVVRsK2FtTTJFZDhqZlVxbSs2KwpVN3JRNzdNTUlqMVdVRkwyRUVqKzNYanRZTzZmeDhkRFZyQ01TVHA1Tno0TmJCMnpFeVdzMnA4ZVl1YWxpL0o5CjJsRXB3cklkZjNEYWR4dUE5V05ZZ0lrMC9TRkdhL3ZOdUVxRzlnPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=</X509Certificate>
+                    </X509Data>
+                </KeyInfo>
+            </Signature></eSocial>

@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<eSocial xmlns="http://www.esocial.gov.br/schema/evt/evtTributos/v02_05_00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <evtTributos Id="ID2F1310BD2F124A7">
+    <ideEvento>
+      <indRetif>1</indRetif>
+      <nrRecibo/>
+      <tpAmb>2</tpAmb>
+      <procEmi>1</procEmi>
+      <verProc>1.0.0</verProc>
+    </ideEvento>
+    <ideEmpregador>
+      <tpInsc>1</tpInsc>
+      <nrInsc>12345678901234</nrInsc>
+    </ideEmpregador>
+    <ideTrabalhador>
+      <cpfTrab>77777777777</cpfTrab>
+      <nmTrab>Gabriela Souza Nascimento</nmTrab>
+    </ideTrabalhador>
+    <infoTributos>
+      <anoBase>2023</anoBase>
+      <vlrBaseCalculo>98000.0</vlrBaseCalculo>
+      <vlrImpostoDevido>8600.0</vlrImpostoDevido>
+    </infoTributos>
+  </evtTributos>
+</eSocial>

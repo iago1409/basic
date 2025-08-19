@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<eSocial xmlns="http://www.esocial.gov.br/schema/evt/evtProcessoTrabalhista/v02_05_00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <evtProcessoTrabalhista Id="ID5C82EBB9BA924A1">
+    <ideEvento>
+      <indRetif>1</indRetif>
+      <nrRecibo/>
+      <tpAmb>2</tpAmb>
+      <procEmi>1</procEmi>
+      <verProc>1.0.0</verProc>
+    </ideEvento>
+    <ideEmpregador>
+      <tpInsc>1</tpInsc>
+      <nrInsc>12345678901234</nrInsc>
+    </ideEmpregador>
+    <ideTrabalhador>
+      <cpfTrab>55555555555</cpfTrab>
+      <nmTrab>Eduarda Lima Pereira</nmTrab>
+      <dtNascto>1989-07-30</dtNascto>
+    </ideTrabalhador>
+    <infoProcesso>
+      <nrProcTrab>0005555-55.2023.5.04.0001</nrProcTrab>
+      <dtDecisao>2023-06-18</dtDecisao>
+      <vlrDevido>21200.0</vlrDevido>
+    </infoProcesso>
+  </evtProcessoTrabalhista>
+</eSocial>

@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<eSocial xmlns="http://www.esocial.gov.br/schema/evt/evtProcessoTrabalhista/v02_05_00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <evtProcessoTrabalhista Id="ID71C5950E451D45A">
+    <ideEvento>
+      <indRetif>1</indRetif>
+      <nrRecibo/>
+      <tpAmb>2</tpAmb>
+      <procEmi>1</procEmi>
+      <verProc>1.0.0</verProc>
+    </ideEvento>
+    <ideEmpregador>
+      <tpInsc>1</tpInsc>
+      <nrInsc>12345678901234</nrInsc>
+    </ideEmpregador>
+    <ideTrabalhador>
+      <cpfTrab>77777777777</cpfTrab>
+      <nmTrab>Gabriela Souza Nascimento</nmTrab>
+      <dtNascto>1993-04-25</dtNascto>
+    </ideTrabalhador>
+    <infoProcesso>
+      <nrProcTrab>0007777-77.2023.5.09.0001</nrProcTrab>
+      <dtDecisao>2023-05-30</dtDecisao>
+      <vlrDevido>17300.0</vlrDevido>
+    </infoProcesso>
+  </evtProcessoTrabalhista>
+</eSocial>

@@ -1,0 +1,43 @@
+<eSocial xmlns="http://www.esocial.gov.br/schema/evt/evtTributos/v02_05_00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <evtTributos Id="ID7A49CD8AEF85415">
+    <ideEvento>
+      <indRetif>1</indRetif>
+      <nrRecibo/>
+      <tpAmb>2</tpAmb>
+      <procEmi>1</procEmi>
+      <verProc>1.0.0</verProc>
+    </ideEvento>
+    <ideEmpregador>
+      <tpInsc>1</tpInsc>
+      <nrInsc>12345678901234</nrInsc>
+    </ideEmpregador>
+    <ideTrabalhador>
+      <cpfTrab>13131313131</cpfTrab>
+      <nmTrab>Leonardo Moura Pinto</nmTrab>
+    </ideTrabalhador>
+    <infoTributos>
+      <anoBase>2023</anoBase>
+      <vlrBaseCalculo>92000.0</vlrBaseCalculo>
+      <vlrImpostoDevido>8100.0</vlrImpostoDevido>
+    </infoTributos>
+  </evtTributos>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+                <SignedInfo>
+                    <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+                    <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+                    <Reference URI="">
+                        <Transforms>
+                            <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+                            <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+                        </Transforms>
+                        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+                        <DigestValue>y4QytUbLeIa1b3hP8LRI5nP3A5srdvPz5JVxgKyjKVw=</DigestValue>
+                    </Reference>
+                </SignedInfo>
+                <SignatureValue>K2iP7OxjzVLJwuMvQ4B/Rjg+f8OCvkEzHYgFH8lz+S53XnTRIICeCNr/Lc9yxJg4FtBjd1wLwB1mZi9FLeME4RI8OPf3CP41UjfKKFZZ3b3/dOVQKNIJ/HUeVaRI/gv6duVbBnJ231axCa21QV1SSVX/VNlim8kPOnpJ3qowPJu3NmHfzQwY9IUwoQ3KPeT8KWs6+B6yiLvrMkRkfmFZzsthaJANGQ1QoPD4BagMS2kg18obyTJghpzlnAFAhkxMmabnIzrBAeGNk9jWdnL97HacUHXjqY5ieQLBdHkwGdAYNMLRLIIAnO5MBct5wvwI3iEoOqWpEOLQ4NRRc/qdhg==</SignatureValue>
+                <KeyInfo>
+                    <X509Data>
+                        <X509Certificate>LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURlRENDQW1DZ0F3SUJBZ0lVSENyMnBHOUhlcTJRUEllWFNzZ1ZMSzdBVjJJd0RRWUpLb1pJaHZjTkFRRUwKQlFBd2FURUxNQWtHQTFVRUJoTUNRbEl4Q3pBSkJnTlZCQWdNQWxOUU1STXdFUVlEVlFRSERBcFR3Nk52SUZCaApkV3h2TVJVd0V3WURWUVFLREF4VVpYTjBJRU52YlhCaGJua3hJVEFmQmdOVkJBTU1HRTF2WTJzZ1pWTnZZMmxoCmJDQkRaWEowYVdacFkyRjBaVEFlRncweU5UQTNNVEl3TURRNU1UUmFGdzB5TmpBM01USXdNRFE1TVRSYU1Ha3gKQ3pBSkJnTlZCQVlUQWtKU01Rc3dDUVlEVlFRSURBSlRVREVUTUJFR0ExVUVCd3dLVThPamJ5QlFZWFZzYnpFVgpNQk1HQTFVRUNnd01WR1Z6ZENCRGIyMXdZVzU1TVNFd0h3WURWUVFEREJoTmIyTnJJR1ZUYjJOcFlXd2dRMlZ5CmRHbG1hV05oZEdVd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUURVQXBsZU1NSXUKaEVUeDQ4SFVWZldoZUJINjBFa1loUzFHbnkwMkV4YW4xQ3A5VUpiTXNXeWhRMmtiTVBoWHZxU0pYZHE0dFVkKwp5Z0ZZMUd0L1dFV0czYmVKbGVTbXVROUpucEhFNE8wQ1NlSWg1K1Z1L1Vod1BVUXdaaTl5bFhOZ0dFZnNKVmsvCjJsVjR2WHpmTW81ekxYeHl2QW5la01GbVgyN3I5ZWJOczJxWi92MW5pWlJpdXdjMWthWTNZV1d5eUhXaUdoNW0KdXIybDhORnRweVlvMVF1MVRKU1FobXdQWERzd1FCNlpYOEVmVCtLUVF4aHdUYmlXMzhvL1RteGxSazh0NnFERAovRCsvWlVlbFRGVVdZenhVNlNoRjhUQU9BWmVaWkRaa2xqOGU4UXlqWm0wM21ZSzVFSjE4dzVrSStHb0V0SXAzClFEMEltNGc3N2pNRkFnTUJBQUdqR0RBV01CUUdBMVVkRVFRTk1BdUNDV3h2WTJGc2FHOXpkREFOQmdrcWhraUcKOXcwQkFRc0ZBQU9DQVFFQVZ1UGNQRjQ4bUJEckc3bWczSW1sZHlDbTUzdzN1aUhBMzh2Q21aai9BMmR1OGNEOApzbWtoQmRoRlRpZkVrSnR5cTVrdlpVN0E2SmVXN2gwdGNJVnBCQXFPd3AzdXQ5Qi84eTAxYWFrVnliSkcycHZaCmdJSG04TTlmYjE4eW9neEVLejhTbWFLS2pEbWdlNlF1OVc1a1B5VmxaRElXanh2Vzh6SDVRcGlLM2VBeTFQU3IKMGlQc1pqaEFhNEUxdkJkN0tZNUtpeDh1cGlkQXQ1US9VRFNrQzJrc2doS2N0ZmQreStxUzZlWWw0Q1QvRTFCbApDd01TVVpyNzJDTEpPTk5KbjV0U3F6M0VKOHJLcW5ManhNNXorZHp4bDE4dmZINnBPa0hNYUJEL2JkRFN2N1h4Cm9sS1IvaU93TVN2WHJoRHJZSnV0K2FQTExWRERrTy9JL3VJcHpBPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=</X509Certificate>
+                    </X509Data>
+                </KeyInfo>
+            </Signature></eSocial>
